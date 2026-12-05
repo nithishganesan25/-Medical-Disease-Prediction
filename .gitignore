@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+.playwright-mcp/
+
+# Large/backup model & dataset files (exceeds GitHub 100MB limit)
+*_baseline_backup.pkl
+*_baseline_backup.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep project datasets, models, and visualizations
+# Do not ignore dataset/, models/, or outputs/

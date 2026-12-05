@@ -1,0 +1,174 @@
+{
+  "model": "KMeans",
+  "n_clusters": 6,
+  "pca_components": 2,
+  "scaler": "MinMaxScaler",
+  "pca_explained_variance_ratio": [
+    0.3334,
+    0.2327
+  ],
+  "pca_total_variance_pct": 56.61,
+  "final_metrics": {
+    "silhouette_score": 0.9227,
+    "davies_bouldin_index": 0.1105,
+    "calinski_harabasz": 7187728.4,
+    "adjusted_rand_index": 0.0034
+  },
+  "best_ari": {
+    "k": 6,
+    "ari": 0.0034
+  },
+  "baseline_metrics": {
+    "silhouette_score": 0.2394,
+    "davies_bouldin_index": 1.4958,
+    "calinski_harabasz": 12583.5
+  },
+  "k_range_evaluation": [
+    {
+      "k": 2,
+      "silhouette": 0.596,
+      "davies_bouldin": 0.7243,
+      "calinski_harabasz": 132978.2,
+      "ari": 0.0064,
+      "wcss": 33978.2
+    },
+    {
+      "k": 3,
+      "silhouette": 0.659,
+      "davies_bouldin": 0.4908,
+      "calinski_harabasz": 166698.3,
+      "ari": -0.01,
+      "wcss": 18123.4
+    },
+    {
+      "k": 4,
+      "silhouette": 0.7435,
+      "davies_bouldin": 0.4021,
+      "calinski_harabasz": 324641.4,
+      "ari": -0.0075,
+      "wcss": 7274.7
+    },
+    {
+      "k": 5,
+      "silhouette": 0.8505,
+      "davies_bouldin": 0.2832,
+      "calinski_harabasz": 624678.4,
+      "ari": -0.0032,
+      "wcss": 2999.9
+    },
+    {
+      "k": 6,
+      "silhouette": 0.9227,
+      "davies_bouldin": 0.1105,
+      "calinski_harabasz": 7187728.4,
+      "ari": 0.0034,
+      "wcss": 216.0
+    },
+    {
+      "k": 7,
+      "silhouette": 0.8429,
+      "davies_bouldin": 0.2515,
+      "calinski_harabasz": 6920163.5,
+      "ari": 0.0081,
+      "wcss": 187.1
+    },
+    {
+      "k": 8,
+      "silhouette": 0.7838,
+      "davies_bouldin": 0.3414,
+      "calinski_harabasz": 6992436.4,
+      "ari": 0.0037,
+      "wcss": 158.8
+    },
+    {
+      "k": 9,
+      "silhouette": 0.7181,
+      "davies_bouldin": 0.4565,
+      "calinski_harabasz": 6951299.9,
+      "ari": 0.0071,
+      "wcss": 139.8
+    },
+    {
+      "k": 10,
+      "silhouette": 0.6753,
+      "davies_bouldin": 0.4948,
+      "calinski_harabasz": 7648894.1,
+      "ari": 0.006,
+      "wcss": 113.0
+    }
+  ],
+  "cluster_summary": [
+    {
+      "cluster": 0,
+      "n_patients": 17972,
+      "pct_of_total": 18.7,
+      "diabetes_rate": 4.16,
+      "avg_age": 34.12,
+      "avg_bmi": 25.48,
+      "avg_HbA1c": 5.46,
+      "avg_glucose": 135.36
+    },
+    {
+      "cluster": 1,
+      "n_patients": 14910,
+      "pct_of_total": 15.51,
+      "diabetes_rate": 4.68,
+      "avg_age": 30.83,
+      "avg_bmi": 24.77,
+      "avg_HbA1c": 5.48,
+      "avg_glucose": 135.43
+    },
+    {
+      "cluster": 2,
+      "n_patients": 22335,
+      "pct_of_total": 23.24,
+      "diabetes_rate": 8.92,
+      "avg_age": 44.69,
+      "avg_bmi": 28.12,
+      "avg_HbA1c": 5.53,
+      "avg_glucose": 138.34
+    },
+    {
+      "cluster": 3,
+      "n_patients": 12052,
+      "pct_of_total": 12.54,
+      "diabetes_rate": 11.14,
+      "avg_age": 42.36,
+      "avg_bmi": 28.11,
+      "avg_HbA1c": 5.58,
+      "avg_glucose": 139.65
+    },
+    {
+      "cluster": 4,
+      "n_patients": 15859,
+      "pct_of_total": 16.5,
+      "diabetes_rate": 10.74,
+      "avg_age": 48.32,
+      "avg_bmi": 28.75,
+      "avg_HbA1c": 5.56,
+      "avg_glucose": 139.08
+    },
+    {
+      "cluster": 5,
+      "n_patients": 12995,
+      "pct_of_total": 13.52,
+      "diabetes_rate": 15.34,
+      "avg_age": 51.51,
+      "avg_bmi": 28.91,
+      "avg_HbA1c": 5.63,
+      "avg_glucose": 142.76
+    }
+  ],
+  "visualizations_saved": [
+    "clustering_elbow_method.png",
+    "silhouette_comparison_k.png",
+    "davies_bouldin_comparison_k.png",
+    "calinski_harabasz_comparison_k.png",
+    "ari_vs_k.png",
+    "cluster_pca_scatter.png",
+    "cluster_distribution.png",
+    "diabetes_rate_by_cluster.png",
+    "diabetes_rate_by_cluster_enhanced.png",
+    "cluster_heatmap.png"
+  ]
+}

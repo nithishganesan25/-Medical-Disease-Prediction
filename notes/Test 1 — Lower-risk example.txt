@@ -1,0 +1,146 @@
+Test 1 — Lower-risk example
+Input	Value
+Age	25.0
+BMI	22.5
+HbA1c	5.2
+Blood glucose	95
+Hypertension	No
+Heart disease	No
+Gender	Female
+Smoking history	never
+
+RF - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+0.50%
+
+DT - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+0.00%
+
+LR - Prediction Result
+Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+0.26%
+
+Test 2 — Higher-risk example
+Test profile B
+Input	Value
+Age	55.0
+BMI	32.0
+HbA1c	8.0
+Blood glucose	220
+Hypertension	Yes
+Heart disease	Yes
+Gender	Male
+Smoking history	former
+
+RF - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+97.45%
+
+DT - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+100.00%
+
+LR - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+99.95%
+
+Test 3 — Younger patient
+Input	Value
+Age	18.5
+BMI	19.0
+HbA1c	5.0
+Blood glucose	85
+Hypertension	No
+Heart disease	No
+Gender	Other
+Smoking history	No Info
+
+RF - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+0.17%
+
+DT - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+0.00%
+
+LR - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+0.00%
+
+Test 4 — Mixed risk factors
+Input	Value
+Age	42.5
+BMI	28.5
+HbA1c	6.2
+Blood glucose	145
+Hypertension	Yes
+Heart disease	No
+Gender	Female
+Smoking history	current
+
+RF - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+53.83%
+
+DT - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+31.02%
+
+LR - Diabetes Risk: Negative
+
+Predicted Diabetes Probability
+
+45.54%
+
+Test 5 — Older patient
+Input	Value
+Age	68.0
+BMI	26.0
+HbA1c	7.2
+Blood glucose	180
+Hypertension	No
+Heart disease	Yes
+Gender	Male
+Smoking history	ever
+
+RF - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+94.19%
+
+DT - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+100.00%
+
+LR - Diabetes Risk: Positive
+
+Predicted Diabetes Probability
+
+98.58%

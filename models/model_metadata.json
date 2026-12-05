@@ -1,0 +1,119 @@
+{
+  "dataset": "Dataset 2 - Diabetes Prediction",
+  "models": {
+    "random_forest": {
+      "model_file": "models/tuned_random_forest.pkl",
+      "best_params": {
+        "n_estimators": 200,
+        "max_depth": 15,
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "selected_threshold": 0.75,
+      "cv_evaluation": {
+        "precision": 0.8804,
+        "recall": 0.7317,
+        "f1_score": 0.7992,
+        "balanced_accuracy": 0.861
+      },
+      "test_evaluation": {
+        "default_0.50": {
+          "accuracy": 0.919,
+          "precision": 0.5242,
+          "recall": 0.8743,
+          "f1_score": 0.6555,
+          "balanced_accuracy": 0.8988,
+          "false_positives": 1345,
+          "false_negatives": 213
+        },
+        "selected_threshold": {
+          "threshold": 0.75,
+          "accuracy": 0.9663,
+          "precision": 0.8711,
+          "recall": 0.7257,
+          "f1_score": 0.7918,
+          "balanced_accuracy": 0.8576,
+          "roc_auc": 0.9737,
+          "pr_auc": 0.8737,
+          "false_positives": 182,
+          "false_negatives": 465
+        }
+      }
+    },
+    "decision_tree": {
+      "model_file": "models/tuned_decision_tree.pkl",
+      "best_params": {
+        "max_depth": 10,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "selected_threshold": 0.8,
+      "test_evaluation": {
+        "default_0.50": {
+          "accuracy": 0.8843,
+          "precision": 0.4273,
+          "recall": 0.9192,
+          "f1_score": 0.5834,
+          "balanced_accuracy": 0.9,
+          "false_positives": 2088,
+          "false_negatives": 137
+        },
+        "selected_threshold": {
+          "threshold": 0.8,
+          "accuracy": 0.9585,
+          "precision": 0.7697,
+          "recall": 0.7552,
+          "f1_score": 0.7624,
+          "balanced_accuracy": 0.8667,
+          "false_positives": 383,
+          "false_negatives": 415
+        }
+      }
+    },
+    "logistic_regression": {
+      "model_file": "models/tuned_logistic_regression.pkl",
+      "best_params": {
+        "C": 0.01,
+        "class_weight": "balanced",
+        "max_iter": 1000,
+        "random_state": 42
+      },
+      "selected_threshold": 0.8,
+      "test_evaluation": {
+        "default_0.50": {
+          "accuracy": 0.8884,
+          "precision": 0.4339,
+          "recall": 0.8737,
+          "f1_score": 0.5799,
+          "balanced_accuracy": 0.8818,
+          "false_positives": 1932,
+          "false_negatives": 214
+        },
+        "selected_threshold": {
+          "threshold": 0.8,
+          "accuracy": 0.949,
+          "precision": 0.7099,
+          "recall": 0.7133,
+          "f1_score": 0.7116,
+          "balanced_accuracy": 0.8425,
+          "false_positives": 494,
+          "false_negatives": 486
+        }
+      }
+    }
+  },
+  "clustering": {
+    "k": 6,
+    "scaler": "MinMaxScaler",
+    "pca_components": 2,
+    "silhouette_score": 0.9227,
+    "davies_bouldin": 0.1105,
+    "calinski_harabasz": 7187728.4,
+    "adjusted_rand_index": 0.0034,
+    "baseline_silhouette": 0.2394,
+    "improvement_pct": "+285.4%"
+  }
+}

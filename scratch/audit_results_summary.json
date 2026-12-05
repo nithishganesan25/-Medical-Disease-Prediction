@@ -1,0 +1,96 @@
+{
+  "syntax_check": {
+    "app.py": "PASSED",
+    "hyperparameter_tuning.py": "PASSED",
+    "decision_tree_tuning.py": "PASSED",
+    "logistic_regression_tuning.py": "PASSED",
+    "model_comparison.py": "PASSED",
+    "model_visualization.py": "PASSED",
+    "src/data_preprocessing.py": "PASSED",
+    "src/data_cleaning.py": "PASSED",
+    "src/data_understanding.py": "PASSED",
+    "src/model_training.py": "PASSED",
+    "src/clustering.py": "PASSED"
+  },
+  "dataset_check": {
+    "dataset2_rows": 96123,
+    "dataset2_cols": 9,
+    "diabetes_positive": 8475,
+    "diabetes_negative": 87648,
+    "status": "PASSED"
+  },
+  "models_check": {
+    "rf_type": "RandomForestClassifier",
+    "rf_threshold": 0.75,
+    "dt_threshold": 0.8,
+    "lr_threshold": 0.8,
+    "status": "PASSED"
+  },
+  "evaluation_check": {
+    "rf_accuracy": 0.9663,
+    "rf_precision": 0.8711,
+    "rf_recall": 0.7257,
+    "rf_f1": 0.7918,
+    "rf_bal_acc": 0.8576,
+    "rf_roc_auc": 0.9737,
+    "rf_pr_auc": 0.8737,
+    "rf_cm": [
+      [
+        17348,
+        182
+      ],
+      [
+        465,
+        1230
+      ]
+    ],
+    "rf_fp": 182,
+    "rf_fn": 465,
+    "rf_tp": 1230,
+    "rf_tn": 17348,
+    "baseline_precision": 0.7612,
+    "baseline_f1": 0.7519,
+    "baseline_recall": 0.7428,
+    "baseline_fp": 395,
+    "status": "PASSED"
+  },
+  "clustering_check": {
+    "clustered_rows": 96123,
+    "k_clusters": 6,
+    "silhouette": 0.9227,
+    "davies_bouldin": 0.1105,
+    "calinski_harabasz": 7187728.4,
+    "cluster_sizes": {
+      "0": 17972,
+      "1": 14910,
+      "2": 22335,
+      "3": 12052,
+      "4": 15859,
+      "5": 12995
+    },
+    "diabetes_rates": {
+      "0": 4.16,
+      "1": 4.68,
+      "2": 8.92,
+      "3": 11.14,
+      "4": 10.74,
+      "5": 15.34
+    },
+    "status": "PASSED"
+  },
+  "prediction_check": {
+    "high_risk_prob": 0.991,
+    "low_risk_prob": 0.0018,
+    "status": "PASSED"
+  },
+  "visualizations_check": {
+    "expected_count": 20,
+    "found_count": 20,
+    "missing": [],
+    "status": "PASSED"
+  },
+  "path_check": {
+    "findings": [],
+    "status": "PASSED"
+  }
+}
